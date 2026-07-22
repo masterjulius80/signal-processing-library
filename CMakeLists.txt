@@ -1,0 +1,8 @@
+﻿cmake_minimum_required(VERSION 3.20)
+project(SignalProcessingLibrary VERSION 1.0.0 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+include_directories(include)
+add_executable(fourier_demo src/Fourier.cpp examples/fourier_example.cpp)
+add_executable(conv_demo src/Convolution.cpp examples/convolution_example.cpp)
+add_executable(filter_demo src/SignalFilter.cpp examples/filter_example.cpp)
